@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="3300 1110 1400 1970">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: url(#linear-gradient-2);
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke-miterlimit: 10;
+        stroke-width: 50px;
+      }
+
+      .cls-2 {
+        stroke: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="3352.85" y1="1730.95" x2="4635.61" y2="1730.95" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#65e6c5"/>
+      <stop offset=".16" stop-color="#43dfb4"/>
+      <stop offset=".31" stop-color="#398cdb"/>
+      <stop offset=".51" stop-color="#8976ef"/>
+      <stop offset=".69" stop-color="#d279c5"/>
+      <stop offset=".85" stop-color="#7596f2"/>
+      <stop offset="1" stop-color="#65e6c5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="3352.85" y1="2634.94" x2="4018.52" y2="2634.94" xlink:href="#linear-gradient"/>
+  </defs>
+  <path class="cls-2" d="M3377.85,2181.18v-900.45c0-76.77,81.22-126.34,149.49-91.25l1053.57,541.48h0l-1053.57,541.48c-68.28,35.09-149.49-14.48-149.49-91.25Z"/>
+  <path class="cls-1" d="M3430.98,2457.93l389.7-214.46c67.26-37.01,149.84,10.24,152.02,86.98l19.45,685.9h0l-569.04-383.45c-63.66-42.9-59.39-137.95,7.87-174.97Z"/>
+</svg>
