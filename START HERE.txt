@@ -1,0 +1,36 @@
+PRIZMA TOOLS | 0.1.0 BETA
+Windows x64 / Autodesk Maya 2027 (tested on 2027.1)
+
+INSTALL / UPDATE
+1. Extract this ZIP using Windows Explorer (Extract All).
+2. Open Maya 2027. For an update, restart Maya first; do not open the existing Prizma shelf or a scene that loads Prizma.
+3. Drag Prizma Tools Installer.py from the extracted folder onto the Maya viewport.
+4. Choose Install / Update. If Maya shows its standard Untrusted Plugin Loading prompt, verify the name prizma.mll and choose Allow for that plugin only. Do not disable Maya security.
+5. The Prizma shelf contains Add/Remove, Edit, Presets, Shortcut and About. After restarting Maya, open a Prizma shelf button to start the tool.
+
+UNINSTALL
+Restart Maya without Prizma loaded or a scene using its custom pickables. Drag Prizma Tools Uninstaller.py into the viewport. Choose Uninstall. Saved presets/preferences and Maya scenes remain intact. Reinstall Prizma before opening scenes that contain its pickable nodes.
+If custom shelf buttons exist, the installer/uninstaller verifies them before modifying the Prizma shelf and keeps local safety copies in the versioned Maya user's Prizma/shelf-backups folder. If Maya has not loaded the saved shelf correctly, setup stops rather than overwriting it. Retain these copies if you need to restore custom buttons through Maya's Shelf Editor.
+
+REQUIREMENTS
+A functioning Windows x64 installation of Maya 2027, with its standard Maya Python, Qt/PySide6 and Microsoft Visual C++ runtime prerequisites. No separate Python, SDK, compiler, pip packages, external tools, account, API credentials, environment variables, administrator privileges or Internet connection is required by Prizma. A browser/mail application is optional for official portfolio links and manually submitted problem reports.
+
+USING PRIZMA
+Add/Remove: select local control transforms, choose a shape and quantity, then Place Pickable. Drag to adjust placement. Edit: select one or several shapes, adjust color, opacity and size, or use Vertices + edges to reshape and rotate; Undo reverses a change, Cancel restores the starting state, Finish commits changes to the scene. Presets: save a layout, drag it into a viewport, move its preview before Confirm, or cancel without creating nodes. Shortcut: record a single key or chord; Maya's original assignments remain saved, and occupied or unverifiable combinations require approval.
+Draw outline: click each vertex and close the outline. The pivot resets to the center of the new shape, and moves/rotations/size changes keep the outline in the viewport. Larger layouts fit the available view; resizing the viewport does not modify the scene. Delete: choose one or more pickables in Edit Mode and use Delete (button or key over the viewport); Undo or Cancel restores staged removals, Finish removes only the pickables. Use the bottom-right Pickables ON/OFF switch to show/hide pickables for that view without modifying Maya controls or saved layouts. Hidden pickables do not accept native selection. Relative units scale with the viewport; pixels maintain fixed viewport-pixel dimensions. Copy outline copies the chosen outline to the selected group.
+If presets cannot load, open About > Preferences > Restore preset backup. Preserve any damaged original. Locked, referenced and instanced controls are not supported for modification. Very dense layouts can redraw slowly. Keep backups of important scenes and use a restart rather than unloading the native plugin while Maya is running.
+Check for Updates is informational only until an official feed exists. Report a Problem opens a draft in your mail application using only the problem description you type; no diagnostics are automatically attached or transmitted. Review the draft before sending it.
+
+Created by Harjot Singh. Official website: https://harjotsinghproductions.com/
+Read LICENSE.txt for the third-party legal notice. This is a beta evaluation build. Keep backups, test it in a copy of your scene, and report reproducible problems.
+
+BETA: KNOWN LIMITATIONS
+Tested on Windows x64 and Maya 2027.1; other point releases, GPU/display configurations and additional production rigs are not independently certified. One complex character rig passed scoped edit/save/reopen tests within a numerical evaluation tolerance. Start with a copy of your scene and keep a backup.
+Large or multi-viewport layouts, especially pickables driven by complex dependency graphs, may reduce playback responsiveness. Hide pickables in a viewport while playing animation if necessary. There is no artificial count limit.
+Overlapping translucent pickables combined with non-default display overrides can show incorrect visual stacking. Avoid that combination during beta evaluation. Ordinary overlap and selection passed scoped testing.
+Restart Maya before updates or uninstallation; do not manually unload and reload the native plug-in in a live session. The exact installer callback and setup were tested; independent physical drag-and-drop on a clean second PC is still pending.
+A two-hour synthetic animation run passed; long-term memory behavior and independent production validation are not certified. Report reproducible issues through About > Report a Problem.
+Display edges: the radial wheel adjusts to available screen bounds. The nine center, corner and edge opening positions passed live Maya testing on one display. Mixed-DPI multi-monitor behavior is not independently certified.
+Very small viewport panes: department panels can float within the available display bounds when a pane is too small. All five departments passed live Maya checks with a 124 x 84 logical-pixel pane. Enlarge the viewport if a panel overlaps work or if a very small screen cannot accommodate its minimum size.
+
+This beta includes the improved Delete hover guidance, screen-bounded radial wheel and floating panels for narrow viewports.
